@@ -1,0 +1,35 @@
+# ---- 构建产物与缓存（绝对不要提交）----
+build/
+.gradle/
+out/
+bin/
+
+# ---- 运行目录（含存档、日志、配置，体积大且因人而异）----
+run/
+run-data/
+logs/
+*.log
+
+# ---- IDE 配置 ----
+.idea/
+*.iml
+*.ipr
+*.iws
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+eclipse/
+.vscode/
+
+# ---- 本地发布目录 ----
+repo/
+mcmodsrepo/
+
+# ---- 系统文件 ----
+Thumbs.db
+.DS_Store
+
+# ---- Forge MDK 自带 ----
+forge*changelog.txt

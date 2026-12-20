@@ -1,0 +1,34 @@
+# ============================================================
+# 模组元数据文件：Forge 启动时必须读到它才会加载你的模组
+# 这里的 modId 必须和 gradle.properties 的 mod_id、主类 @Mod 的常量完全一致
+# ============================================================
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+
+license="All Rights Reserved"
+
+[[mods]]
+modId="star_tract_magic"
+version="${mod_version}"
+# 模组列表里显示的名字，中文可以直接写，Forge 用 UTF-8 读取本文件
+displayName="全职法师"
+authors="Laihanlin"
+description='''全职法师主题模组：星尘碎片、魔力凝练、魔能积累、星子点亮考验与法师等级成长。'''
+# 模组列表左侧的小图标，路径相对于 jar 根目录（对应 src/main/resources/logo.png）
+logoFile="logo.png"
+
+# ---------- 依赖声明 ----------
+# 没有这一段，Forge 会在加载时给出警告，正式发布前务必保留
+[[dependencies.star_tract_magic]]
+modId="forge"
+mandatory=true
+versionRange="${forge_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.star_tract_magic]]
+modId="minecraft"
+mandatory=true
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
