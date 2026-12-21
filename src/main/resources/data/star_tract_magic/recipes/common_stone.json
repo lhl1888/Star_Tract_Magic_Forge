@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "star_tract_magic:star_dust"
+    }
+  ],
+  "result": {
+    "item": "star_tract_magic:common_stone",
+    "count": 1
+  }
+}
